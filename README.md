@@ -1,8 +1,6 @@
 # PyQt5-Revision-App
 Desktop PyQt5 mathematics revision app powered by Gemini (gemini-3.5-flash-lite) with background QThread topic/content loading, syllabus-aware prompts, and spoiler-guarded practice questions.
 
-A desktop PyQt5 application for generating syllabus-aligned mathematics revision notes, formulas, common mistakes, and practice questions using the Google GenAI SDK (`gemini-3.5-flash-lite`).
-
 ## Features
 - **Dynamic Syllabus Topics:** Fetches topic lists asynchronously via `TopicLoadThread` for `Cambridge As Math`, `Cambridge A2 Math`, and `AKU-EB Math` (excluding exam paper titles/numbers).
 - **Study Modes:** Supports `Revision Notes`, `Formula`, `Common Mistakes`, and `Practice Questions`.
